@@ -1,0 +1,17 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.SpinName" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Cor da marca primária para o modo escuro. -->
+        <item name="colorPrimary">@color/dark_primary_blue</item>
+        <item name="colorPrimaryVariant">@color/dark_primary_variant_blue</item>
+        <item name="colorOnPrimary">@color/black</item> <!-- Texto em cor primária escura -->
+        <!-- Cor da marca secundária para o modo escuro. -->
+        <item name="colorSecondary">@color/dark_secondary_orange</item>
+        <item name="colorSecondaryVariant">@color/dark_secondary_variant_orange</item>
+        <item name="colorOnSecondary">@color/black</item> <!-- Texto em cor secundária escura -->
+        <item name="android:colorBackground">@color/dark_background</item>
+        <!-- Cor da barra de status. -->
+        <item name="android:statusBarColor" tools:targetApi="l">?attr/colorPrimaryVariant</item>
+        <!-- Personalize seu tema aqui. -->
+    </style>
+</resources>

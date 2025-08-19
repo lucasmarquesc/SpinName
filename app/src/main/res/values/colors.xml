@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="blue_500">#3F51B5</color> <!-- Azul principal da roleta -->
+    <color name="blue_700">#303F9F</color> <!-- Azul escuro para variante -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+
+    <color name="orange_200">#FFCC80</color> <!-- Laranja claro da roleta -->
+    <color name="orange_700">#F57C00</color> <!-- Laranja escuro para variante -->
+
+    <color name="teal_200">#80CBC4</color> <!-- Azul-turquesa da roleta -->
+    <color name="teal_700">#00796B</color> <!-- Azul-turquesa escuro para variante -->
+
+    <color name="red_200">#EF9A9A</color> <!-- Vermelho claro da roleta -->
+    <color name="red_700">#D32F2F</color> <!-- Vermelho escuro para variante -->
+
+    <color name="green_200">#A5D6A7</color> <!-- Verde claro da roleta -->
+    <color name="green_700">#388E3C</color> <!-- Verde escuro para variante -->
+
+    <color name="yellow_A400">#FFEA00</color> <!-- Amarelo do ponteiro da roleta -->
+    <!-- Cores do Tema Escuro (res/values/colors.xml) -->
+    <!-- Adicione estas cores ao seu arquivo colors.xml existente. -->
+    <color name="dark_primary_blue">#90CAF9</color> <!-- Um azul mais claro para o tema escuro -->
+    <color name="dark_primary_variant_blue">#42A5F5</color> <!-- Um azul médio para o tema escuro -->
+    <color name="dark_secondary_orange">#FFB74D</color> <!-- Um laranja mais vibrante para o tema escuro -->
+    <color name="dark_secondary_variant_orange">#FFA726</color> <!-- Um laranja médio para o tema escuro -->
+    <color name="dark_background">#121212</color> <!-- Um tom escuro para o background -->
+    <color name="light_background">#F0F8FF</color> <!-- Um tom branco para o background do tema claro -->
+</resources>
